@@ -14,17 +14,16 @@
         let low = 0;
         let high = dataArray.length - 1;
         let mid;
-        let guess;
+        let midValue;
 
         while (low <= high) {
             mid = Math.floor((high + low) / 2); // 중앙값 인덱스
-            guess = dataArray[mid]; // 중앙값
+            midValue = dataArray[mid];
 
-            console.log('mid: ' + mid + ', guess: ' + guess);
-        
-            if (guess === target) {
-                return mid; // 해당 인데스
-            } else if (guess > target) {
+            console.log('mid: ' + mid + ', midValue: ' + midValue);
+            if (midValue === target) return mid; // 해당 인덱스
+            
+            if (midValue > target) {
                 high = mid - 1;
             } else {
                 low = mid + 1;
@@ -38,10 +37,10 @@
 
 < 결과 >
 
-    mid: 4, guess: 38
-    mid: 1, guess: 5
-    mid: 2, guess: 8
-    mid: 3, guess: 29
+    mid: 4, midValue: 38
+    mid: 1, midValue: 5
+    mid: 2, midValue: 8
+    mid: 3, midValue: 29
     29의 인덱스 : 3
 
 < 설명 ><br><br>
