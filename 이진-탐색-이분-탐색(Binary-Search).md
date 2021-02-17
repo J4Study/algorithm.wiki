@@ -6,7 +6,7 @@
 ***
 
 < 구현 > 
-
+```js
     var arr = [2,5,8,29,38,50,87,92,100];
 
     function binarySearch (dataArray,target) {
@@ -34,7 +34,7 @@
     }
 
     console.log('29의 인덱스 : ' + binarySearch(arr, 29));
-
+```
 < 결과 >
 
     mid: 4, midValue: 38
