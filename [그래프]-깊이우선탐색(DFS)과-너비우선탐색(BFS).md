@@ -101,3 +101,7 @@ console.log(bfs(graph, "A"));
 
 ### 시간복잡도
 DFS와 BFS는 모두 노드 수+간선 수만큼의 복잡도를 지닌다. 즉, O(n)
+
+
+
+https://devuna.tistory.com/32 이거 참고해보시죠 (DFS)
