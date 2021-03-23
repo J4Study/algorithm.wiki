@@ -12,4 +12,4 @@
 
 * [깊이우선탐색(DFS)]([그래프]-깊이우선탐색(DFS)과-너비우선탐색(BFS))
 
-* [너비우선탐색(BFS)](너비우선탐색(BFS,-Breadth-First-Search))
+* [너비우선탐색(BFS)]([그래프]너비우선탐색(BFS,-Breadth-First-Search))
