@@ -7,4 +7,3 @@
 - BFS 에서는 Queue를 사용했다면 다익스트라 알고리즘은 우선순위 큐를 사용한다
 
 ## 3. 동작 원리
-![](https://blog.naver.com/merongvvvv/222065831713)
