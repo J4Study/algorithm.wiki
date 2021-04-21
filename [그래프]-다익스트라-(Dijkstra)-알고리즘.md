@@ -7,30 +7,47 @@
 - BFS 에서는 Queue를 사용했다면 다익스트라 알고리즘은 우선순위 큐를 사용한다
 
 ## 3. 동작 원리
-![다익스트라](https://postfiles.pstatic.net/MjAyMTAzMTZfMjE3/MDAxNjE1OTAxMDY3NzQ0.BE1eWKPNXxKvx2mYPEWwBqvycPpd7j8M7eB8vRDtRr0g.-oW0dVWdM-NTa9TywbBTsRgvLMYaPxpPuC5ZkFltKqMg.PNG.qo98333/image.png?type=w966)
+![다익스트라1](https://t1.daumcdn.net/cfile/tistory/999F0B495AEF07B723)
+> cost는 그 점을 가기 위한 값을 기록하는 배열
+0번을 시작점으로 해서 0번에서 갈 수 있는 모든 정점에 대해 최단 거리를 구함<br>
+아직 각 점들에 대한 거리를 아무것도 모름으로 모두 무한대로 초기화.<br>
+0번점에서 시작함으로 0번으로 가는 값은 0으로 갱신.<br>
 
-> 0에서 출발한다고 가정했을 때 0 정점을 제외한 나머지로의 경로를 모두 무한대로 초기화
+![다익스트라2](https://t1.daumcdn.net/cfile/tistory/9927E5495AEF07B717)
 
-![다익스트라2](https://postfiles.pstatic.net/MjAyMTAzMTZfMjY3/MDAxNjE1OTAxMjA4MTQ3.cUOMFIS6UypYpohb2yZGBkRAI-oB2E41vay663-7GGwg.dtR7kExi7nMDmXthJdg8IBKGmQdiWgnus4LSnIy-9cQg.PNG.qo98333/image.png?type=w966)
+> 0번 점을 방문하고 0번 정점에서 갈 수 있는 1, 2, 3 정점에 대해 기존 cost배열에 있는 값과 0에서 가는 값을 비교해서 작을 경우 갱신.<br>
+위 그래프의 경우 1, 2, 3 정점이 무한대 였음으로 각각 5, 8, 10으로 갱신.<br>
 
-> 0에서 갈 수 있는 정점은 1, 2, 3. 해당 점에서 각 정점으로의 가중치를 변경. 그중 가장 최단 거리인 정점 1로 이동
+![다익스트라3](https://t1.daumcdn.net/cfile/tistory/99837D495AEF07B825)
 
-![다익스트라3](https://postfiles.pstatic.net/MjAyMTAzMTZfMTk3/MDAxNjE1OTAxMjU3NTc3._eN9_6CvgUXVLmsntsZeEQRc-FxfRM7NNLAMEW3V8KIg.SV1KBjecbcaXUOg3NEVMGsbWSyrwocJyDvVvMDgXzBgg.PNG.qo98333/image.png?type=w966)
+> 방문하지 않은 정점 (1,2,3,4,5) 중에서 값이 가장 작은 정점(1번) 을 방문합니다.
+1번을 통해서 갈 수 있는 점(2, 4, 5) 에 가는 거리는 0번에서 1번으로 가는 거리
+5 에서 1번에서 각점으로 가는 거리 1,2,5를 더해주면 됩니다.
+2,4,5 번 모두 1번을 통해서 가는 거리가 더 짧음으로 2,4,5번점의 값을 갱신해줍니다.
 
-> 1로 이동 후 방문했던 곳을 제외한 나머지 갈 수 있는 정점은 4, 5, 2
-현재 위치의 점인 1의 가중치 5에서 각 점으로 이동하는 가중치를 더해서 현재까지 이동한 값과
-최소값을 기록 해준다.
+![다익스트라4](https://t1.daumcdn.net/cfile/tistory/998F2C495AEF07B824)
 
-![다익스트라4](https://postfiles.pstatic.net/MjAyMTAzMTZfODYg/MDAxNjE1OTAxNTg0MTcz.d8yHS-I8IqAcmpmstp439vasPb2j5t6474e02bezdGAg.CgAWWlgmJp17j_fC6xFQ9oS_1RBILb4NcLkNbGQwv4Yg.PNG.qo98333/image.png?type=w966)
+> 방문하지 않은 점 중 2번의 값이 가장 작음으로 2번을 방문합니다.
+2번을 통해서 갈수 있는 3,5번의 점을 이전의 값과 비교하면 
+9로 더 짧아짐으로 3을 갱신해줍니다.
 
-> 2, 4 , 5 중 최소값인 2번으로 이동한다 이동후 갈 수 있는 점인 3 , 5 중
-현재 2번 가중치인 9에서 각 이동 가중치인 3 , 6을 더한다.
-기존 값과 최소값을 기록 해준다.
+![다익스트라5](https://t1.daumcdn.net/cfile/tistory/99BCCA495AEF07B820)
 
-![다익스트라5](https://postfiles.pstatic.net/MjAyMTAzMTZfMjkg/MDAxNjE1OTAyOTM5NTU4.LVZkZ0HgOTLgN2_GVTwM9kZ1OFH5ukG0HfAJgBCN2N0g.aFuB2SbGM7XMC-pdL6UIqHXoQgGXOhsSSmTb68Vb8_og.PNG.qo98333/image.png?type=w966)
+> ​같은 방법으로 4번점을 방문해줍니다.
+4번점을 통해서 5번으로 갈 경우 9 (4까지의 거리 7 + 4에서 5로 가는 거리 2) 임으로 
+기존의 10보다 작아짐으로 갱신해줍니다.
 
-> ​나머지 갈 수 있는 점중 4 , 5 , 3 중 최소 가치인 4 로 이동한다.
-그렇게 최소값중 먼저 수 인 3으로 그 다음 5 로 이동한다.
+![다익스트라6](https://t1.daumcdn.net/cfile/tistory/99EF49495AEF07B82E)
+
+> 3번점을 방문합니다.
+3번점에서 갈 수 있는 점이 없음으로 다음점으로 갑니다.
+
+![다익스트라7](https://t1.daumcdn.net/cfile/tistory/99B5E5495AEF07B921)
+
+> 5번점을 방문합니다.
+5번점에서 갈 수 있는 점이 없음으로 종료합니다.
+
+위의 과정들을 거친뒤에 나타나는 cost배열이 실제 최단경로가 됩니다.
 
 
 ***
@@ -38,7 +55,9 @@
 ## 4. 소스 구현
 1. 배열
 - 시간 복잡도 : O(N^2)   ( N : 정점의 수 )
+- 배열을 이용하는 경우는 매번 다음 방문할 최단거리인 점을 찾기 위해 선형탐색(O(V)) 을 해야한다.
 - 정점의 갯수는 많은데 간선의 갯수가 적은 경우 매우 비효율적이다.
+
 
 ```java
 public class Dijkstra_Algorithm {
