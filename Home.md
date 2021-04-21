@@ -15,4 +15,4 @@
 
 * [너비우선탐색(BFS)]([그래프]-너비우선탐색(BFS))
 
-* [해시 탐색 (Hash Search)](해시-탐색-(Hash-Search))
+* [다익스트라 (Dijkstra) 알고리즘](다익스트라 (Dijkstra) 알고리즘))
