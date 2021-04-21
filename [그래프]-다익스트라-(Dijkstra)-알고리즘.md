@@ -41,7 +41,7 @@
 - 정점의 갯수는 많은데 간선의 갯수가 적은 경우 매우 비효율적이다.
 
 ```java
-public class Dijkstra_Project {
+public class Dijkstra_Algorithm {
 
     public static int number = 6;
     public static int INF = 10000000; // 무한대를 표현
