@@ -38,6 +38,83 @@
 ## 4. 소스 구현
 1. 배열
 - 시간 복잡도 : O(N^2)   ( N : 정점의 수 )
+- 정점의 갯수는 많은데 간선의 갯수가 적은 경우 매우 비효율적이다.
+
+```java
+public class Dijkstra_Project {
+
+    public static int number = 6;
+    public static int INF = 10000000; // 무한대를 표현
+    public static boolean[] visited = new boolean[6]; // 방문여부
+    public static int[] distance = new int[6];    // 거리
+
+    // 전체 그래프를 초기화한다.
+    public static int[][] arr = {
+            {0, 2, 5, 1, INF, INF},
+            {2, 0, 3, 2, INF, INF},
+            {5, 3, 0, 3, 1, 5},
+            {INF, INF, 1, 1, 0, 2},
+            {INF, INF, 5, INF, 2, 0}
+    };
+
+    public static void main(String args[]) {
+        dijkstra(0);
+        for (int i=0; i<number; i++) {
+            System.out.println("다익스트라 결과: " + distance[i]);
+        }
+    }
+
+    // 방문하지 않은 노드들 중에서 가장 최소 거리를 가지는 정점을 반환하는 함수
+    public static int getSmallIndex() {
+        int min = INF;
+        int index = 0;
+
+        for (int i=0; i<number; i++) {
+            // 거리가 최소 거리보다 작고, 방문하지 않은 노드라면
+            if (distance[i] < min && !visited[i]) {
+                // 최소 거리를 해당 값으로 갱신해준다.
+                min = distance[i];
+                // 그 위치를 기억할 수 있도록한다.
+                index = i;
+
+            }
+        }
+
+        return index;
+
+    }
+
+    // 다익스트라를 수행하는 함수
+    public static void dijkstra(int start) {
+        for (int i=0; i<number; i++) {
+            // 시작부터 모든 정점의 거리를 담아둔다.
+            distance[i] = arr[start][i];
+        }
+
+        visited[start] = true;
+
+        for (int i=0; i<number-2; i++) {
+            // 현재 방문하지 않은 노드 중 가장 작은 index 를 현재 노드로 가져온 다음
+            int current = getSmallIndex();
+            // 해당 노드를 방문 처리해준다.
+            visited[current] = true;
+            // 그 노드에 인접한 모든 노드를 하나씩 확인
+            for (int j=0; j<6; j++) {
+                // 현재 그 노드를 방문하지 않았다면
+                if (!visited[j]) {
+                    // 현재 그 노드까지의 최소 비용에서 그 노드를 거쳐서 그 노드에 인접한 노드로 가는 것을 더한 값이
+                    // < 현재 그 인접한 노드로 가는 최소 비용보다 작으면
+                    if (distance[current] + arr[current][j] < distance[j]) {
+                        // 그 값을 갱신해준다.
+                        distance[j] = distance[current] + arr[current][j];
+                    }
+
+                }
+            }
+        }
+
+    }
+}
 
 
 
