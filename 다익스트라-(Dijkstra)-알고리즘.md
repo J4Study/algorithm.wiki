@@ -7,4 +7,16 @@
 - BFS 에서는 Queue를 사용했다면 다익스트라 알고리즘은 우선순위 큐를 사용한다
 
 ## 3. 동작 원리
-``````
+![다익스트라](https://postfiles.pstatic.net/MjAyMTAzMTZfMjE3/MDAxNjE1OTAxMDY3NzQ0.BE1eWKPNXxKvx2mYPEWwBqvycPpd7j8M7eB8vRDtRr0g.-oW0dVWdM-NTa9TywbBTsRgvLMYaPxpPuC5ZkFltKqMg.PNG.qo98333/image.png?type=w966)
+
+> 0에서 출발한다고 가정했을 때 0 정점을 제외한 나머지로의 경로를 모두 무한대로 초기화
+
+![다익스트라2](https://postfiles.pstatic.net/MjAyMTAzMTZfMjY3/MDAxNjE1OTAxMjA4MTQ3.cUOMFIS6UypYpohb2yZGBkRAI-oB2E41vay663-7GGwg.dtR7kExi7nMDmXthJdg8IBKGmQdiWgnus4LSnIy-9cQg.PNG.qo98333/image.png?type=w966)
+
+> 0에서 갈 수 있는 정점은 1, 2, 3. 해당 점에서 각 정점으로의 가중치를 변경. 그중 가장 최단 거리인 정점 1로 이동
+
+![다익스트라3](https://postfiles.pstatic.net/MjAyMTAzMTZfMTk3/MDAxNjE1OTAxMjU3NTc3._eN9_6CvgUXVLmsntsZeEQRc-FxfRM7NNLAMEW3V8KIg.SV1KBjecbcaXUOg3NEVMGsbWSyrwocJyDvVvMDgXzBgg.PNG.qo98333/image.png?type=w966)
+
+> 1로 이동 후 방문했던 곳을 제외한 나머지 갈 수 있는 정점은 4, 5, 2
+현재 위치의 점인 1의 가중치 5에서 각 점으로 이동하는 가중치를 더해서 현재까지 이동한 값과
+최소값을 기록 해준다.
