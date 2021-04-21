@@ -29,9 +29,7 @@
 
 ![다익스트라5](https://postfiles.pstatic.net/MjAyMTAzMTZfMjkg/MDAxNjE1OTAyOTM5NTU4.LVZkZ0HgOTLgN2_GVTwM9kZ1OFH5ukG0HfAJgBCN2N0g.aFuB2SbGM7XMC-pdL6UIqHXoQgGXOhsSSmTb68Vb8_og.PNG.qo98333/image.png?type=w966)
 
-> ​
-
-나머지 갈 수 있는 점중 4 , 5 , 3 중 최소 가치인 4 로 이동한다.
+> ​나머지 갈 수 있는 점중 4 , 5 , 3 중 최소 가치인 4 로 이동한다.
 그렇게 최소값중 먼저 수 인 3으로 그 다음 5 로 이동한다.
 
 
@@ -40,6 +38,8 @@
 ## 4. 소스 구현
 1. 배열
 - 시간 복잡도 : O(N^2)   ( N : 정점의 수 )
+
+
 
 2. 힙(우선순위 큐)
 - 시간 복잡도 : O(E log N)   ( E : 간선의 수 , N : 정점의 수 )
