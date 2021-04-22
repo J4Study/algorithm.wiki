@@ -57,6 +57,8 @@
 - 배열을 이용하는 경우는 매번 다음 방문할 최단거리인 점을 찾기 위해 선형탐색(O(V)) 을 해야한다.
 - 정점의 갯수는 많은데 간선의 갯수가 적은 경우 매우 비효율적이다.
 
+예 ) 
+![소스구현예](https://postfiles.pstatic.net/MjAyMDA4MjBfMTYy/MDAxNTk3ODk5NzcyODA2.K_COY-6imwfNYYqS1r0lgxOPnIP6dzEAKvywpIxYHIwg.vvwVbm_iLUY1fx5JPIIe0eBq4JXOUgId48lo0gtONDgg.PNG.merongvvvv/image.png?type=w966)
 
 ```java
 public class Dijkstra_Algorithm {
@@ -68,12 +70,12 @@ public class Dijkstra_Algorithm {
 
     // 그래프를 2차원 배열로 표현
     public static int[][] arr = {
-            {0, 5, 8, 10, INF, INF},
-            {5, 0, 1, INF, 2, 2},
-            {8, 1, 0, 3, INF, 6},
-            {10, INF, 2, 0, INF, INF},
-            {INF, 2, INF, INF, 0, 2},
-            {INF, 5, 6, INF, 2, 0}
+            {0, 2, 5, 1, INF, INF},
+            {2, 0, 3, 2, INF, INF},
+            {5, 3, 0, 3, 1, 5},
+            {1, 2, 3, 0, 1, INF},
+            {INF, INF, 1, 1, 0, 2},
+            {INF, INF, 5, INF, 2, 0}
     };
 
     public static void main(String args[]) {
