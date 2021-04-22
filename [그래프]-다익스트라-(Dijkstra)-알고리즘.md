@@ -66,13 +66,14 @@ public class Dijkstra_Algorithm {
     public static boolean[] visited = new boolean[6]; // 방문여부
     public static int[] distance = new int[6];    // 거리
 
-    // 전체 그래프를 초기화한다.
+    // 그래프를 2차원 배열로 표현
     public static int[][] arr = {
-            {0, 2, 5, 1, INF, INF},
-            {2, 0, 3, 2, INF, INF},
-            {5, 3, 0, 3, 1, 5},
-            {INF, INF, 1, 1, 0, 2},
-            {INF, INF, 5, INF, 2, 0}
+            {0, 5, 8, 10, INF, INF},
+            {5, 0, 1, INF, 2, 2},
+            {8, 1, 0, 3, INF, 6},
+            {10, INF, 2, 0, INF, INF},
+            {INF, 2, INF, INF, 0, 2},
+            {INF, 5, 6, INF, 2, 0}
     };
 
     public static void main(String args[]) {
