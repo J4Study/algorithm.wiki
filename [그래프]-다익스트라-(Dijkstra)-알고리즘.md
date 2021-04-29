@@ -150,18 +150,18 @@ public class Dijkstra_Algorithm_PriorityQueue {
 	static int[] distance;
 	static int num;
 	static int INF = 10000000;
+
 	public static void main(String[] args) {
 		arr = new int[6][6];
 		visit = new boolean[6];
 		distance = new int[6];
 		
-		
-		arr = new int[][]{ { 0, 2, 5, 1, INF, INF },
-						   { 2, 0, 3, 2, INF, INF },
-						   { 5, 3, 0, 3, 1, 5 },
-						   { 1, 2, 3, 0, 1, INF },
-						   { INF, INF, 1, 1, 0, 2 },
-						   { INF, INF, 5, INF, 2, 0 } };
+                arr = new int[][]{ { 0, 2, 5, 1, INF, INF },
+                                   { 2, 0, 3, 2, INF, INF },
+                                   { 5, 3, 0, 3, 1, 5 },
+                                   { 1, 2, 3, 0, 1, INF },
+                                   { INF, INF, 1, 1, 0, 2 },
+                                   { INF, INF, 5, INF, 2, 0 } };
 		
 		
 		num = arr.length;
