@@ -17,9 +17,9 @@
 
 * [다익스트(Dijkstra)알고리즘]([그래프]-다익스트라-(Dijkstra)-알고리즘)
 
-# 개인별 정리
+# 자료구조 정리
 
-##  3. 자료구조 정리(배열, Stack, Queue, LinkedList)
+##  1. 배열, Stack, Queue, LinkedList
 * [예은](이진-탐색-이분-탐색(Binary-Search))
 
 * [혜윤](이진-탐색-이분-탐색(Binary-Search))
