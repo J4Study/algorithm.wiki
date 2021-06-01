@@ -100,7 +100,7 @@ console.log(arr.push(3, 4));      // 4
 console.log(arr.shift())          // 1 ->제거한 요소를 반환
 ```
 -------
-# LinkedList(링크드 리스트)
+# LinkedList(연결리스트)
 
-**LinkedList란?**
+[참고](https://www.zerocho.com/category/Algorithm/post/58008a628475ed00152d6c4d)
 
