@@ -119,6 +119,62 @@
 
 # Stack
 
+- ### 스택이란 ? (push, pop)<br>
+    스택은 '차곡 차곡 쌓여진 더미'를 의미한다. 데이터를 마지막에 넣고, 마지막에 넣은 데이터를 먼저 꺼내는 후입선출(LIFO - Last In First Out)방식의 자료구조다.<br>
+    스택에 데이터를 넣는 것을 푸시라 하고 스택에서 데이터를 꺼내는 것을 팝이라 한다.<br><br>
+
+Array.prototype.push
+- push 메서드는 인수로 전달받은 모든 값을 원본 배열의 마지막 요소로 추가하고 변경된 **length 프로퍼티 값을 반환**한다.<br>
+- push 메서드는 원본 배열을 직접 변경한다. 따라서 push 메서드보다 es6의 스프레드 문법을 사용하는 편이 좋다.<br>
+- 성능 면에서 좋지 않다. 마지막 요소로 추가할 요소가 하나뿐이라면 push 메서드 보다 length 프로퍼티를 사용하는게 더 빠르다.
+
+```js
+const arr = [1, 2];
+
+let result = arr.push(3, 4);
+console.log(result); // 4
+console.log(arr); // [1, 2, 3, 4]
+
+arr[arr.length] = 5;
+console.log(arr); // [1, 2, 3, 4, 5]
+
+const newArr = [...arr, 6];
+console.log(newArr); // [1, 2, 3, 4, 5, 6];
+console.log(arr); // [1, 2, 3, 4, 5];
+```
+
+Array.prototype.pop
+- pop 메서드는 원본 배열에서 마지막 요소를 제거하고 제거한 요소를 반환한다.<br>
+- 원본이 빈 배열이라면 undefined를 반환한다.<br>
+- pop 메서드는 원본 배열을 직접 변경한다.
+
+```js
+const arr = [1, 2];
+
+let result = arr.pop();
+console.log(result); // 2
+
+console.log(arr); // [1]
+```
+
 # Queue
+
+- ### Queue란 ? (push, shift) <br>
+    스택은 '차곡 차곡 쌓여진 더미'를 의미한다. 데이터를 마지막에 넣고, 처음 데이터, 즉 가장 먼저 넣은 데이터를 먼저 꺼내는 선입선출(FIFO - First In First Out)방식의 자료구조다.<br>
+    스택은 언제나 마지막에 넣은 최신 데이터를 취득하지만 큐는 언제나 데이터를 넣은 순서대로 취득한다.<br><br>
+
+Array.prototype.shift
+- shift 메서드는 원본 배열에서 첫 번째 요소를 제거하고 제거한 요소를 반환한다.<br>
+- 원본이 빈 배열이라면 undefined를 반환한다.<br>
+- shift 메서드는 원본 배열을 직접 변경한다.
+
+```js
+const arr = [1, 2];
+
+let result = arr.shift();
+console.log(result); // 1
+
+console.log(arr); // [2]
+```
 
 # LinkedList
