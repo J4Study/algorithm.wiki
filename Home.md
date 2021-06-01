@@ -22,9 +22,9 @@
 ##  1. 배열, Stack, Queue, LinkedList
 * [예은]((예은)-배열,-Stack,-Queue,-LinkedList)
 
-* [혜윤](이진-탐색-이분-탐색(Binary-Search))
+* [혜윤]((혜윤)-배열,-Stack,-Queue,-LinkedList)
 
-* [연주](이진-탐색-이분-탐색(Binary-Search))
+* [연주]((연주)-배열,-Stack,-Queue,-LinkedList)
 
-* [정민](이진-탐색-이분-탐색(Binary-Search))
+* [정민]((정민)-배열,-Stack,-Queue,-LinkedList)
 
