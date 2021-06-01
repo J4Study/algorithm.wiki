@@ -20,7 +20,7 @@
 # 자료구조 정리
 
 ##  1. 배열, Stack, Queue, LinkedList
-* [예은](이진-탐색-이분-탐색(Binary-Search))
+* [예은](이진 탐색 이분 탐색(Binary Search)adfasdfasdffasfdasdfasd)
 
 * [혜윤](이진-탐색-이분-탐색(Binary-Search))
 
