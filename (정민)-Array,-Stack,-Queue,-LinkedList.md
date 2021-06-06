@@ -81,6 +81,43 @@ int[][] score = {
 * index 값을 유지하기 귀해 전체 객체의 위치 이동.
 * 잦은 원소의 이동, 삭제가 발생할 경우 ArrayList보다 LinkedList를 사용하는 것이 좋다.
 
+> ArrayList 구현
+```Java
+// 선언
+ArrayList<Integer> arrList = new ArrayList<Integer>();
+
+// add() 메소드를 이용한 요소의 저장
+arrList.add(30);
+arrList.add(20);
+arrList.add(30);
+arrList.add(40);
+
+// for문과 get() 메소드를 이용한 요소의 출력
+for(int i = 0; i < arrList.size(); i++) {
+   System.out.println(arrList.get(i));
+} 
+
+// remove() 메소드를 이용한 요소의 제거
+arrList.remove(1);
+
+// enhanced for문과 get() 메소드를 이용한 요소의 출력
+for(int e : arrList) {
+   System.out.println(e);
+}
+
+//Collection.sort() 메소드를 이용한 요소의 정렬
+Collection.sort(arrList);
+
+//iterator() 메소드와 get() 메소드를 이용한 요소의 출력
+Iterator<Integer> iter = arrList.iterator();
+while (iter.hasNext()) {
+   System.out.print(iter.next());
+}
+
+// set() 메소드를 이용한 요소의 변경
+arrList.set(0, 20);
+```
+
 ![ArrayList 삽입 과정](https://media.vlpt.us/images/adam2/post/448cdf66-1186-469d-bcb8-868c8897c49f/image.png)
 ArrayList의 삽입
 
