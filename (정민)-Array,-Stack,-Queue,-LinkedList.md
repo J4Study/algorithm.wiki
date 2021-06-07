@@ -1,13 +1,64 @@
+# Stack (스택)
+1.
+* 후입선출 (LIFO)
+* 데이터를 쌓는 형식으로 저장
+* 주로 깊이 우선 탐색 (DFS) 에서 사용
+* 재귀적 함수를 호출할 때 사용
+> 사용법
+```Java
+// 스택 샘플
+public class StackSample {
+
+	public void sample() {
+                // 스택 선언
+		Stack<Integer> stack = new Stack<>();
+
+		stack.add(1); // 1을 넣는다
+		stack.add(2); // 2를 넣는다
+		stack.add(3); // 3을 넣는다 
+		System.out.println("현재 stack의 상태 : " + stack); // [1,2,3]
+		
+		Stack<Integer> stack2 = new Stack<>();
+		stack2.push(4); // 4를 넣는다
+		stack2.push(5); // 5를 넣는다
+		stack2.addAll(stack);
+		System.out.println("현재 stack2의 상태 : " + stack2); // [4,5,1,2,3]
+		
+		Stack<Integer> stack3 = new Stack<>();
+		stack3.addAll(stack);
+		stack3.addAll(stack2); // [1,2,3,4,5,1,2,3]
+		System.out.println("추가한 값 : " + stack + "(stack), " + stack2 + "(stack2), \n현재 stack3의 상태 : " + stack3);
+                // 추가한 값 : [1, 2, 3](stack), [4, 5, 1, 2, 3](stack2)
+		System.out.println("pop으로 꺼낸 값 : " + stack3.pop() + ", \n현재 stack3의 상태 : " + stack3); // 3
+		System.out.println("peek으로 꺼낸 값 : " + stack3.peek() + ", \n현재 stack3의 상태 : " + stack3); // 2
+		System.out.println("stack3의 크기 : " + stack3.size()); // 7
+		System.out.println("stack3이 비어있는지 체크 : " + stack3.empty()); // false
+		System.out.println("stack3에 2가 포함되는지 체크 : " + stack3.contains(2)); // true
+		System.out.println("*** clear로 모든 값을 제거 ***");
+		stack3.clear();
+		System.out.println("현재 stack3의 상태 : " + stack3); // []
+	}
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		StackSample ss = new StackSample();
+		ss.sample();
+		
+	}
+
+}
+```
 # Array (배열)
 1. 특징
 * 여러 데이터를 하나의 이름으로 그룹핑해서 관리하기 위한 자료구조.
 index와 값의 쌍으로 구성
 * index는 값에 대한 유일무이한 식별자
-* 연속된 메모링의 공간으로 이루어져 있다
+* 연속된 메모링의 공간으로 이루어져 있다.
 * 배열은 정의와 동시에 길이를 지정하며 길이를 바꿀 수 없다.
 2. 장점
-* 인덱스를 통한 검색이 용이함
-* 연속적으로 메모리 관리가 편하다
+* 인덱스를 통한 검색이 용이.
+* 연속적으로 메모리 관리가 편하다.
 3. 단점
 * 크기가 고정되어 있기 때문에 어떤 엘리먼트가 삭제되면, 삭제된 상태를 빈 공간으로 남겨두어야한다 -> 메모리 낭비
 * 정적으로 배열의 크기를 컴파일 이전에 정해주어야 한다.
