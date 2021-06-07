@@ -1,9 +1,10 @@
 # Stack (스택)
-1.
+1. 특징
 * 후입선출 (LIFO)
 * 데이터를 쌓는 형식으로 저장
 * 주로 깊이 우선 탐색 (DFS) 에서 사용
 * 재귀적 함수를 호출할 때 사용
+* 기본적으로 push를 이용하여 값을 추가하지만 add로 추가할 수도 있다.
 > 사용법
 ```Java
 // 스택 샘플
@@ -48,6 +49,27 @@ public class StackSample {
 	}
 
 }
+```
+# Queue (큐)
+1. 특징
+* 선입선출 (FIFO)
+* 먼저 저장한 데이터가 먼저 나오는 형식
+* 넓이 우선 탐색 (BFS) 에서 사용
+* 큐의 앞쪽 (front)은 삭제 연산만 수행, 큐의 뒷쪽 (rear)은 삽입 연산만 수행
+* Stack은 클래스이기 때문에 바로 객체 생성이 가능하지만, Queue는 인터페이스이므로 사용자가 직접 Queue를 구현하거나 Queue를 구현한 클래스를 사용해야한다.
+> 사용법
+```Java
+Queue<Integer> queue = new LinkedList<>();
+// LinkedList 를 이용해서 Queue 생성
+queue.add(1); // 1 추가
+queue.add(2); // 2 추가
+queue.offer(3); // 3 추가
+
+queue.poll(); // queue의 첫번째 값을 반환하고 비어있다면 null
+queue.remove(); // queue의 첫번째 값을 삭제
+queue.clear(); // queue를 초기화
+
+queue.peek(); // queue의 첫번째 값을 참조만 하고 싶을 때
 ```
 # Array (배열)
 1. 특징
