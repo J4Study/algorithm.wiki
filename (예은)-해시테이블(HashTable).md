@@ -121,3 +121,5 @@ class HashTable {
 - Map : 자바스크립트의 객체에서 key는 언제나 문자열만 가능하지만, Map은 key에 함수, 숫자, 배열 같은 타입이 들어오는 것도 가능하다.<br>
 또한 객체는 정렬되지 않은 반면, Map은 order가 있다.<br>
 - Set : Set은 Map과 거의 유사하지만, 메모리 공간에 value는 저장하지 않고 key만 저장한다는 점이 다르다.
+
+https://evan-moon.github.io/2019/06/25/hashtable-with-js/
