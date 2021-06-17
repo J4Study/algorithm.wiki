@@ -197,6 +197,9 @@ console.log(arr); // [2]
 - (단) 특정 위치의 데이터를 검색하기 위해서는 처음부터 끝까지 순회해야 하기 때문에 탐색에 비효율적이다.
 - 추가와 삭제가 많다면 연결 리스트
 
+참조 : https://velog.io/@riceintheramen/Linked-list<br>
+참조 : https://boycoding.tistory.com/33
+
 ```js
 class Node {
   constructor(data) {
@@ -277,6 +280,3 @@ class LinkedList {
   }
 }
 ```
-
-참조 : https://velog.io/@riceintheramen/Linked-list<br>
-참조 : https://boycoding.tistory.com/33
