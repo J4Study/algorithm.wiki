@@ -197,6 +197,86 @@ console.log(arr); // [2]
 - (단) 특정 위치의 데이터를 검색하기 위해서는 처음부터 끝까지 순회해야 하기 때문에 탐색에 비효율적이다.
 - 추가와 삭제가 많다면 연결 리스트
 
+```js
+class Node {
+  constructor(data) {
+    this.data = data;
+    this.next = null;
+  }
+}
+
+
+class LinkedList {
+  constructor() {
+    this.head = null;
+    this.length = 0;
+  }
+
+  append(data) {
+    let node = new Node(data);
+    let curr = this.head;
+    if (!curr) {
+      this.head = node;
+    } else {
+      while(curr.next) {
+        curr = curr.next;
+      }
+      curr.next = node;
+    }
+    this.length++;
+  }
+
+  search(position) {
+    if (position < 0 || position > this.length) return null;
+
+    let curr = this.head;
+    let index = 0;
+    while(index++ < position) {
+      curr = curr.next;
+    }
+
+    return curr.data;
+  }
+
+  removeAt(position) {
+    if (position < 0 || position > this.length) return null;
+    
+    let curr = this.head;
+    let prev, index = 0;
+
+    if (position === 0) {
+      this.head = curr.next;
+    } else {
+      while(index++ < position) {
+        prev = curr;
+        curr = curr.next;
+      }
+
+      prev.next = curr.next;
+    }
+    this.length--;
+    curr.next = null;
+
+    return curr.data;
+  }
+
+  indexOf(data) {
+    let curr = this.head;
+    let index = 0;
+    while(curr) {
+      if (curr.data === data) return index;
+      index++;
+      curr = curr.next;
+    }
+    return -1;
+  }
+
+  remove(data) {
+    let index = this.indexOf(data);
+    return this.removeAt(index);
+  }
+}
+```
 
 참조 : https://velog.io/@riceintheramen/Linked-list<br>
 참조 : https://boycoding.tistory.com/33
