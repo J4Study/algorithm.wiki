@@ -65,3 +65,54 @@
 
 위의 선형 탐사법과 제곱 탐사법을 사용했다면 모두 해시의 결과가 1이어서 연쇄적으로 충돌이 발생해야 할 값들이다.<br>
 하지만 이중 해싱을 사용하면 한 번의 충돌만으로 모든 값을 저장할 수 있다.<br>
+
+
+```js
+(완성본 아님)
+
+const getIndexBelowMaxForKey = function(str, max){
+      var hash = 0;
+      for (var i = 0; i < str.length; i++) {
+        hash = (hash<<5) + hash + str.charCodeAt(i);
+           hash = hash & hash; // Convert to 32bit integer
+        hash = Math.abs(hash);
+      }
+      return hash % max;
+};
+
+class HashTable {
+  constructor() {
+    this.limit = 8;
+    this.storage = LimitedArray(this._limit);
+  }
+
+  insert(k, v) {
+    var index = getIndexBelowMaxForKey(k, this.limit);
+    let value = this.storage.get(index);
+    let obj = {};
+    if (value) {
+      obj = value;
+      obj[k] = v;
+      this.storage.set(index, obj);
+    } else {
+      obj[k] = v;
+      this.storage.set(index, obj);
+    }
+  }
+
+  retrieve(k) {
+    var index = getIndexBelowMaxForKey(k, this.limit);
+    return this.storage.get(index)[k];
+  }
+
+  remove(k) {
+    var index = getIndexBelowMaxForKey(k, this.limit);
+    this.storage.each(function (el, i) {
+      if (index === i) {
+        delete el[k];
+      }
+    });
+  }
+}
+
+```
