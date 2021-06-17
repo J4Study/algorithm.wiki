@@ -122,5 +122,5 @@ class HashTable {
 또한 객체는 정렬되지 않은 반면, Map은 order가 있다.<br>
 - Set : Set은 Map과 거의 유사하지만, 메모리 공간에 value는 저장하지 않고 key만 저장한다는 점이 다르다.
 
-HashTable : https://evan-moon.github.io/2019/06/25/hashtable-with-js/
+HashTable : https://evan-moon.github.io/2019/06/25/hashtable-with-js/<br>
 Map, Set : https://velog.io/@yesdoing/JavaScript-Collections
