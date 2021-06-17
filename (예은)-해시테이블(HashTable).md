@@ -74,7 +74,7 @@ const getIndexBelowMaxForKey = function(str, max){
       var hash = 0;
       for (var i = 0; i < str.length; i++) {
         hash = (hash<<5) + hash + str.charCodeAt(i);
-           hash = hash & hash; // Convert to 32bit integer
+           hash = hash & hash;
         hash = Math.abs(hash);
       }
       return hash % max;
@@ -116,3 +116,8 @@ class HashTable {
 }
 
 ```
+### javascript - Map, Set<br>
+자바스크립트에서 해쉬 테이블은 Object가 대표적이지만, 다른 프로그래밍 언어에 존재하는 해쉬 테이블의 종류인 Map, Set 또한 ES6 이후 자바스크립트에 추가가 되었다.<br>
+- Map : 자바스크립트의 객체에서 key는 언제나 문자열만 가능하지만, Map은 key에 함수, 숫자, 배열 같은 타입이 들어오는 것도 가능하다.<br>
+또한 객체는 정렬되지 않은 반면, Map은 order가 있다.<br>
+- Set : Set은 Map과 거의 유사하지만, 메모리 공간에 value는 저장하지 않고 key만 저장한다는 점이 다르다.
