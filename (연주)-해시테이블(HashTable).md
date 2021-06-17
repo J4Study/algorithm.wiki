@@ -35,7 +35,7 @@
 
 *  선형 탐사법(Linear Probing) : 충돌시, n만큼 이동한 인덱스 부여
 *  제곱 탐사법(Quadratic Probing) : n(충돌횟수)^2^만큼 이동하여 탐사한 인덱스 부여
-*  이중해싱(Double Hashing) : 충돌시, 이동할 탐사폭을 또 다른 해시함수 이용
+*  이중해싱(Double Hashing) : 충돌시, 또 다른 해시함수를 이용하여 이동할 탐사폭을 구함
 
 <br>
 
