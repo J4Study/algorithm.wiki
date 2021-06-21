@@ -14,9 +14,23 @@
 * 해시 테이블(Hash Table)의 크기가 유한적이고 해시 함수(Hash Function)의 특성상 해시 충돌(Hash Collision)이 발생할 수 밖에 없다.
 * 충돌이 없거나 적으면  O(1)의 상수 시간에 가까워지고, 충돌이 발생하면 할수록 성능은 점점 O(n)에 가까워진다.
 
+3. 해시 충돌 (Hash Collision)
+* 무한한 값(해시테이블에서는 KEY를 의미한다.)을 유한한 값(해시 테이블에서는 Hash를 의미한다.)으로 표현하면서 서로 다른 두 개 이상의 유한한 값이 동일한 출력 값을 가지게 된다는 것이다.
+
+![](https://media.vlpt.us/post-images/cyranocoding/99252300-b226-11e9-89af-8fc0a61dbc3e/1YWWO5pFPN70lM7jOKsPHw.png)
+* John과 Sandra의 hash가 같다. 이런 현상을 hash collision 이라고 한다.
+* Hash Collision은 필연적으로 나타날 수 밖에 없다. n+1개의 비둘기가 n개의 비둘기 집에 들어간다면 적어도 1개 이상의 비둘기 집에 2마리 이상의 비둘기가 있을 것이다.
+
+4. 해시 충돌 (Hash Collision) 의 해결 방법
+1) chaining
+chaining은 해시 테이블의 버킷을 관리하기위해 다른 자료구조(ex: LinkedList)를 더 추가하여 유연하게 만드는 구조 (더 자주 사용되는 기법)
+2) open addressing 
+open addressing은 해시테이블 버킷 크기는 고정시키되 저장해 둘 위치를 잘 찾는 데 관심을 둔 구조
+
+
 > 사용법
 ```Java
-// 해시테이블(Hash Table) 샘플
+// 해시테이블(Hash Table) 샘플 (chaining 기법 사용)
 
 public class HashTable<K,V> {
  
@@ -84,3 +98,4 @@ public class HashTable<K,V> {
 }
 
 ```
+위 코드에서 44,45 라인이 키값 충돌을 회피하기 위한 chaning 기법을 사용한 곳이다.
