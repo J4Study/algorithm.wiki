@@ -99,3 +99,36 @@ public class HashTable<K,V> {
 
 ```
 위 코드에서 44,45 라인이 키값 충돌을 회피하기 위한 chaning 기법을 사용한 곳이다.
+
+```Java
+public class Main {
+
+    public static void main(String[] args) throws IOException {
+ 
+        // { (1 -> 20), (2 -> 70), (42 -> 80), (4 -> 25),
+        // (12 -> 44) , (14 -> 32) (17 -> 11), (13 -> 78), (37 - > 98) }
+        HashTable<Integer, Integer> hashTable = new HashTable<>();
+ 
+        hashTable.put(1, 20)  ;
+        hashTable.put(2, 70)  ;
+        hashTable.put(42, 80) ;
+        hashTable.put(4, 25)  ;
+        hashTable.put(12, 44) ;
+        hashTable.put(14, 32) ;
+        hashTable.put(17, 11) ;
+        hashTable.put(13, 78) ;
+        hashTable.put(37, 98) ;
+ 
+        System.out.println(hashTable.get(1)) ;
+        System.out.println(hashTable.get(2)) ;
+        System.out.println(hashTable.get(42)) ;
+        System.out.println(hashTable.get(4)) ;
+        System.out.println(hashTable.get(12)) ;
+        System.out.println(hashTable.get(14)) ;
+        System.out.println(hashTable.get(17)) ;
+        System.out.println(hashTable.get(13)) ;
+        System.out.println(hashTable.get(37)) ;
+    }
+ 
+}
+```
