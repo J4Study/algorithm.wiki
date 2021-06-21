@@ -23,9 +23,9 @@
 
 4. 해시 충돌 (Hash Collision) 의 해결 방법
 1) chaining
-chaining은 해시 테이블의 버킷을 관리하기위해 다른 자료구조(ex: LinkedList)를 더 추가하여 유연하게 만드는 구조 (더 자주 사용되는 기법)
+**chaining**은 해시 테이블의 버킷을 관리하기위해 다른 자료구조(ex: LinkedList)를 더 추가하여 유연하게 만드는 구조 (더 자주 사용되는 기법)
 2) open addressing 
-open addressing은 해시테이블 버킷 크기는 고정시키되 저장해 둘 위치를 잘 찾는 데 관심을 둔 구조
+**open addressing**은 해시테이블 버킷 크기는 고정시키되 저장해 둘 위치를 잘 찾는 데 관심을 둔 구조
 
 
 > 사용법
