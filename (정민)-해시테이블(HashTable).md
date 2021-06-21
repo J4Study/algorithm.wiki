@@ -74,8 +74,8 @@ public class HashTable<K,V> {
         }
  
         // hash값이 동일한 것이 없으면 버킷의 리스트 맨앞에 데이터를 추가한다.
-**        Bucket newEntry = new Bucket(hash, key, value, (Bucket<K, V>) table[index]);**
-        **table[index] = newEntry;**
+        Bucket newEntry = new Bucket(hash, key, value, (Bucket<K, V>) table[index]);
+        table[index] = newEntry;
  
         return null;
     }
@@ -98,7 +98,7 @@ public class HashTable<K,V> {
 }
 
 ```
-위 코드에서 볼드체 부분이 키값 충돌을 회피하기 위한 chaning 기법을 사용한 곳이다.
+위 코드에서 Bucket newEntry 선언 부분이 키값 충돌을 회피하기 위한 chaning 기법을 사용한 곳이다.
 
 ```Java
 public class Main {
