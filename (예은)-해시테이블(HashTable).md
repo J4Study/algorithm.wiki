@@ -64,58 +64,8 @@
 이렇게 하면, 최초 해시로 같은 값이 나오더라도 다른 해시 함수를 거치면서 다른 탐사 이동폭을 제공하기 때문에 다른 공간에 값이 골고루 저장될 확률도 높아진다.<br><br>
 
 위의 선형 탐사법과 제곱 탐사법을 사용했다면 모두 해시의 결과가 1이어서 연쇄적으로 충돌이 발생해야 할 값들이다.<br>
-하지만 이중 해싱을 사용하면 한 번의 충돌만으로 모든 값을 저장할 수 있다.<br>
+하지만 이중 해싱을 사용하면 한 번의 충돌만으로 모든 값을 저장할 수 있다.<br><br>
 
-
-```js
-(완성본 아님)
-
-const getIndexBelowMaxForKey = function(str, max){
-      var hash = 0;
-      for (var i = 0; i < str.length; i++) {
-        hash = (hash<<5) + hash + str.charCodeAt(i);
-           hash = hash & hash;
-        hash = Math.abs(hash);
-      }
-      return hash % max;
-};
-
-class HashTable {
-  constructor() {
-    this.limit = 8;
-    this.storage = LimitedArray(this._limit);
-  }
-
-  insert(k, v) {
-    var index = getIndexBelowMaxForKey(k, this.limit);
-    let value = this.storage.get(index);
-    let obj = {};
-    if (value) {
-      obj = value;
-      obj[k] = v;
-      this.storage.set(index, obj);
-    } else {
-      obj[k] = v;
-      this.storage.set(index, obj);
-    }
-  }
-
-  retrieve(k) {
-    var index = getIndexBelowMaxForKey(k, this.limit);
-    return this.storage.get(index)[k];
-  }
-
-  remove(k) {
-    var index = getIndexBelowMaxForKey(k, this.limit);
-    this.storage.each(function (el, i) {
-      if (index === i) {
-        delete el[k];
-      }
-    });
-  }
-}
-
-```
 ### javascript - Map, Set<br>
 자바스크립트에서 해쉬 테이블은 Object가 대표적이지만, 다른 프로그래밍 언어에 존재하는 해쉬 테이블의 종류인 Map, Set 또한 ES6 이후 자바스크립트에 추가가 되었다.<br>
 - Map : 자바스크립트의 객체에서 key는 언제나 문자열만 가능하지만, Map은 key에 함수, 숫자, 배열 같은 타입이 들어오는 것도 가능하다.<br>
