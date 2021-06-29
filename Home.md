@@ -28,21 +28,7 @@
 * [정민](@정민)
 
 
-##  1. Array, Stack, Queue, LinkedList
-* [예은]((예은)-Array,-Stack,-Queue,-LinkedList)
+ **1. Array, Stack, Queue, LinkedList**
 
-* [혜윤]((혜윤)-Array,-Stack,-Queue,-LinkedList)
-
-* [연주]((연주)-Array,-Stack,-Queue,-LinkedList)
-
-* [정민]((정민)-Array,-Stack,-Queue,-LinkedList)
-
-##  2. 해시테이블(HashTable)
-* [예은]((예은)-해시테이블(HashTable))
-
-* [혜윤]((혜윤)-해시테이블(HashTable))
-
-* [연주]((연주)-해시테이블(HashTable))
-
-* [정민]((정민)-해시테이블(HashTable))
+ **2. 해시테이블(HashTable)**
 
