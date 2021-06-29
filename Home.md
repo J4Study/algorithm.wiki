@@ -19,6 +19,15 @@
 
 # 자료구조 정리
 
+* [예은](@예은)
+
+* [혜윤](@혜윤)
+
+* [연주](@연주)
+
+* [정민](@정민)
+
+
 ##  1. Array, Stack, Queue, LinkedList
 * [예은]((예은)-Array,-Stack,-Queue,-LinkedList)
 
